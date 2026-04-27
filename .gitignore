@@ -1,0 +1,30 @@
+#Qt generated files
+moc_*.cpp
+qrc_*.cpp
+ui_*.h
+#Build directories
+build-*/
+Build-*/
+*/build-*/
+#Qt Creator project files
+*.pro.user
+*.pro.user.*
+#Qt Creator session files
+*.creator
+*.creator.*
+#Qt Creator backup files
+*~.nib
+*~.nib.*
+#Cmake generated files
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+IDE CMakeLists.txt.user
+#Qt Creator CMake generated files
+*.cmake.user
+#IDE specific files
+*.sln
+*.vcxproj*
+*.xcodeproj
+*.user
+*.user.userdata
